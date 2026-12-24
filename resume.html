@@ -30,6 +30,23 @@ body {
 header {
     border-bottom: 3px solid #d97706;
     padding-bottom: 18px;
+    display: flex;
+    align-items: center;
+    gap: 25px;
+}
+
+.profile-photo {
+    width: 135px;
+    height: 155px;
+    object-fit: cover;
+    object-position: center 25%;
+    border: 3px solid #d97706;
+    border-radius: 8px;
+    flex-shrink: 0;
+}
+
+.header-details {
+    flex: 1;
 }
 
 h1 {
@@ -106,6 +123,10 @@ button {
         display: none;
     }
 
+    a {
+        color: #315b89;
+    }
+
     @page {
         size: A4;
         margin: 12mm;
@@ -120,6 +141,17 @@ button {
     .resume {
         padding: 22px;
     }
+
+    header {
+        flex-direction: column;
+        text-align: center;
+        gap: 15px;
+    }
+
+    .profile-photo {
+        width: 125px;
+        height: 145px;
+    }
 }
 </style>
 </head>
@@ -129,26 +161,44 @@ button {
 <div class="resume">
 
 <header>
-    <h1>ASHOK</h1>
 
-    <div class="role">
-        B.E. COMPUTER SCIENCE ENGINEERING STUDENT
+    <img
+        src="profile.jpg"
+        alt="Ashok Profile Photo"
+        class="profile-photo"
+    >
+
+    <div class="header-details">
+
+        <h1>ASHOK</h1>
+
+        <div class="role">
+            B.E. COMPUTER SCIENCE ENGINEERING STUDENT
+        </div>
+
+        <div class="contact">
+            Phone: 8904187405<br>
+
+            Email:
+            <a href="mailto:ashokssanjive180@gmail.com">
+                ashokssanjive180@gmail.com
+            </a><br>
+
+            GitHub:
+            <a href="https://github.com/ashoks-01"
+               target="_blank" rel="noopener">
+                github.com/ashoks-01
+            </a><br>
+
+            Portfolio:
+            <a href="https://ashoks-01.github.io/ashok-portfolio/"
+               target="_blank" rel="noopener">
+                View Portfolio
+            </a>
+        </div>
+
     </div>
 
-    <div class="contact">
-        Phone: 8904187405<br>
-        Email:
-        <a href="mailto:ashokssanjive180@gmail.com">
-        ashokssanjive180@gmail.com</a><br>
-
-        GitHub:
-        <a href="https://github.com/ashoks01">
-        github.com/ashoks01</a><br>
-
-        Portfolio:
-        <a href="https://ashoks-01.github.io/ashok-portfolio/">
-        View Portfolio</a>
-    </div>
 </header>
 
 <section>
@@ -191,6 +241,7 @@ CGPA: 7.5
 <h2>ACADEMIC PROJECT</h2>
 
 <div class="project">
+
 <strong>QR-Based Food Ordering Website</strong>
 
 <p>
@@ -208,6 +259,7 @@ place orders and track order status.
 The system includes an admin dashboard for managing orders
 and menu availability.
 </p>
+
 </div>
 </section>
 
