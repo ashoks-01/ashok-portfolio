@@ -43,6 +43,7 @@ header {
     border: 3px solid #d97706;
     border-radius: 8px;
     flex-shrink: 0;
+    display: block;
 }
 
 .header-details {
@@ -108,6 +109,11 @@ button {
     cursor: pointer;
 }
 
+@page {
+    size: A4;
+    margin: 12mm;
+}
+
 @media print {
     body {
         padding: 0;
@@ -123,13 +129,9 @@ button {
         display: none;
     }
 
-    a {
-        color: #315b89;
-    }
-
-    @page {
-        size: A4;
-        margin: 12mm;
+    .profile-photo {
+        print-color-adjust: exact;
+        -webkit-print-color-adjust: exact;
     }
 }
 
@@ -163,7 +165,7 @@ button {
 <header>
 
     <img
-        src="profile.jpg"
+        src="https://ashoks-01.github.io/ashok-portfolio/profile.jpg"
         alt="Ashok Profile Photo"
         class="profile-photo"
     >
@@ -185,14 +187,13 @@ button {
             </a><br>
 
             GitHub:
-            <a href="https://github.com/ashoks-01"
-               target="_blank" rel="noopener">
+            <a href="https://github.com/ashoks-01" target="_blank">
                 github.com/ashoks-01
             </a><br>
 
             Portfolio:
             <a href="https://ashoks-01.github.io/ashok-portfolio/"
-               target="_blank" rel="noopener">
+               target="_blank">
                 View Portfolio
             </a>
         </div>
@@ -203,7 +204,6 @@ button {
 
 <section>
 <h2>CAREER OBJECTIVE</h2>
-
 <p>
 Motivated third-year B.E. Computer Science Engineering student
 interested in developing practical software applications and
@@ -215,7 +215,6 @@ knowledge to real-world projects.
 
 <section>
 <h2>EDUCATION</h2>
-
 <p>
 <strong>B.E. Computer Science Engineering</strong><br>
 Maratha Mandal's Engineering College, Belagavi<br>
@@ -227,7 +226,6 @@ CGPA: 7.5
 
 <section>
 <h2>TECHNICAL SKILLS</h2>
-
 <ul>
 <li>HTML</li>
 <li>CSS</li>
@@ -239,33 +237,23 @@ CGPA: 7.5
 
 <section>
 <h2>ACADEMIC PROJECT</h2>
-
 <div class="project">
-
 <strong>QR-Based Food Ordering Website</strong>
-
-<p>
-<strong>Technologies:</strong>
-PHP, MySQL, HTML, CSS, JavaScript
-</p>
-
+<p><strong>Technologies:</strong> PHP, MySQL, HTML, CSS, JavaScript</p>
 <p>
 Developed a web-based restaurant ordering system that allows
 customers to scan table QR codes, browse the food menu,
 place orders and track order status.
 </p>
-
 <p>
 The system includes an admin dashboard for managing orders
 and menu availability.
 </p>
-
 </div>
 </section>
 
 <section>
 <h2>AREAS OF INTEREST</h2>
-
 <ul>
 <li>Web Development</li>
 <li>Software Development</li>
@@ -276,7 +264,6 @@ and menu availability.
 
 <section>
 <h2>PERSONAL PROFILE</h2>
-
 <p>
 <strong>Name:</strong> Ashok<br>
 <strong>Course:</strong> B.E. Computer Science Engineering<br>
