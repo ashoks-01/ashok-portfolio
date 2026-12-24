@@ -48,6 +48,7 @@ header {
 
 .header-details {
     flex: 1;
+    min-width: 0;
 }
 
 h1 {
@@ -107,6 +108,7 @@ button {
     border: none;
     border-radius: 5px;
     cursor: pointer;
+    font-size: 15px;
 }
 
 @page {
@@ -118,18 +120,23 @@ button {
     body {
         padding: 0;
         background: white;
+        -webkit-print-color-adjust: exact;
+        print-color-adjust: exact;
     }
 
     .resume {
+        max-width: 100%;
         box-shadow: none;
         padding: 20px;
     }
 
     button {
-        display: none;
+        display: none !important;
     }
 
     .profile-photo {
+        display: block !important;
+        visibility: visible !important;
         print-color-adjust: exact;
         -webkit-print-color-adjust: exact;
     }
@@ -151,8 +158,21 @@ button {
     }
 
     .profile-photo {
-        width: 125px;
-        height: 145px;
+        width: 135px;
+        height: 155px;
+        margin: auto;
+    }
+
+    .header-details {
+        width: 100%;
+    }
+
+    h1 {
+        font-size: 29px;
+    }
+
+    .contact {
+        overflow-wrap: anywhere;
     }
 }
 </style>
@@ -164,10 +184,12 @@ button {
 
 <header>
 
+    <!-- PROFILE PHOTO -->
     <img
         src="https://ashoks-01.github.io/ashok-portfolio/profile.jpg"
         alt="Ashok Profile Photo"
         class="profile-photo"
+        loading="eager"
     >
 
     <div class="header-details">
@@ -237,18 +259,27 @@ CGPA: 7.5
 
 <section>
 <h2>ACADEMIC PROJECT</h2>
+
 <div class="project">
+
 <strong>QR-Based Food Ordering Website</strong>
-<p><strong>Technologies:</strong> PHP, MySQL, HTML, CSS, JavaScript</p>
+
+<p>
+<strong>Technologies:</strong>
+PHP, MySQL, HTML, CSS, JavaScript
+</p>
+
 <p>
 Developed a web-based restaurant ordering system that allows
 customers to scan table QR codes, browse the food menu,
 place orders and track order status.
 </p>
+
 <p>
 The system includes an admin dashboard for managing orders
 and menu availability.
 </p>
+
 </div>
 </section>
 
