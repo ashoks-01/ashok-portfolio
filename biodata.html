@@ -4,7 +4,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Ashok | Biodata</title>
+<title>Ashok S - Personal Biodata</title>
 
 <style>
 * {
@@ -13,32 +13,33 @@
 
 body {
     margin: 0;
-    padding: 35px 18px;
+    padding: 30px 15px;
     background: #090d18;
     color: #f4f7fb;
-    font: 16px/1.7 Arial, sans-serif;
+    font-family: Arial, sans-serif;
+    line-height: 1.7;
 }
 
 main {
-    max-width: 800px;
+    max-width: 750px;
     margin: auto;
+    padding: 35px;
     background: #111827;
     border: 1px solid #263449;
     border-radius: 16px;
-    padding: 35px;
 }
 
-.back-link {
+.back {
     color: #64d5e8;
     text-decoration: none;
 }
 
-.profile-container {
+.profile {
     text-align: center;
     margin: 25px 0;
 }
 
-.profile-photo {
+.profile img {
     width: 145px;
     height: 165px;
     object-fit: cover;
@@ -49,33 +50,37 @@ main {
 
 h1 {
     color: #64d5e8;
-    margin-top: 10px;
+    margin-bottom: 5px;
+}
+
+.subtitle {
+    color: #a7b2c5;
 }
 
 h2 {
-    font-size: 19px;
     color: #64d5e8;
-    margin-top: 28px;
-}
-
-p {
-    color: #a7b2c5;
+    font-size: 20px;
+    margin-top: 30px;
+    border-bottom: 1px solid #263449;
+    padding-bottom: 8px;
 }
 
 .row {
     display: flex;
     justify-content: space-between;
-    gap: 20px;
+    gap: 15px;
     padding: 12px 0;
     border-bottom: 1px solid #263449;
 }
 
 .row span:first-child {
     color: #a7b2c5;
+    font-weight: bold;
 }
 
 .row span:last-child {
     text-align: right;
+    overflow-wrap: anywhere;
 }
 
 a {
@@ -87,9 +92,9 @@ a:hover {
     text-decoration: underline;
 }
 
-@media(max-width:550px) {
+@media(max-width: 550px) {
     body {
-        padding: 15px 10px;
+        padding: 12px;
     }
 
     main {
@@ -110,105 +115,112 @@ a:hover {
     body {
         background: white;
         color: black;
-        padding: 0;
     }
 
     main {
-        max-width: 100%;
         background: white;
         color: black;
         border: none;
     }
 
-    p, .row span:first-child {
-        color: #333;
+    .back {
+        display: none;
     }
 
-    .back-link {
-        display: none;
+    h1, h2 {
+        color: #17243a;
+    }
+
+    .row span:first-child,
+    .subtitle {
+        color: #444;
     }
 }
 </style>
 </head>
 
 <body>
+
 <main>
 
-<a class="back-link" href="index.html">← Back to Portfolio</a>
+<a href="index.html" class="back">← Back to Portfolio</a>
 
-<div class="profile-container">
+<div class="profile">
     <img
-        src="profile.jpg"
-        alt="Ashok Profile Photo"
-        class="profile-photo"
-    >
-    <h1>ASHOK — Biodata</h1>
-    <p>Personal and academic profile.</p>
+        src="https://ashoks-01.github.io/ashok-portfolio/profile.jpg"
+        alt="Ashok Profile Photo">
+
+    <h1>ASHOK S</h1>
+    <div class="subtitle">Personal Biodata</div>
 </div>
 
 <h2>Personal Details</h2>
 
 <div class="row">
-    <span>Name</span>
-    <span>Ashok</span>
+    <span>Full Name</span>
+    <span>Ashok S</span>
+</div>
+
+<div class="row">
+    <span>Date of Birth</span>
+    <span>09 January 2006</span>
+</div>
+
+<div class="row">
+    <span>Gender</span>
+    <span>Male</span>
+</div>
+
+<div class="row">
+    <span>Nationality</span>
+    <span>Indian</span>
+</div>
+
+<div class="row">
+    <span>Phone Number</span>
+    <span>8904187405</span>
 </div>
 
 <div class="row">
     <span>Email</span>
-    <span>ashokssanjive180@gmail.com</span>
+    <span>
+        <a href="mailto:ashokssanjive180@gmail.com">
+            ashokssanjive180@gmail.com
+        </a>
+    </span>
 </div>
+
+<div class="row">
+    <span>Address</span>
+    <span>Nagarasanahalli Village, Davanagere District, Karnataka</span>
+</div>
+
+<div class="row">
+    <span>Languages Known</span>
+    <span>Kannada, English, Telugu and Hindi</span>
+</div>
+
+<h2>Online Profiles</h2>
 
 <div class="row">
     <span>GitHub</span>
     <span>
         <a href="https://github.com/ashoks-01" target="_blank">
-            github.com/ashoks-01
+            Visit GitHub
         </a>
     </span>
 </div>
 
-<h2>Education</h2>
-
 <div class="row">
-    <span>Degree</span>
-    <span>B.E. Computer Science Engineering</span>
+    <span>Portfolio</span>
+    <span>
+        <a href="https://ashoks-01.github.io/ashok-portfolio/" target="_blank">
+            View Portfolio
+        </a>
+    </span>
 </div>
-
-<div class="row">
-    <span>College</span>
-    <span>Maratha Mandal's Engineering College, Belagavi</span>
-</div>
-
-<div class="row">
-    <span>Academic year</span>
-    <span>3rd Year</span>
-</div>
-
-<div class="row">
-    <span>Expected graduation</span>
-    <span>2028</span>
-</div>
-
-<div class="row">
-    <span>CGPA</span>
-    <span>7.5</span>
-</div>
-
-<h2>Technical Skills</h2>
-<p>HTML · CSS · JavaScript · PHP · MySQL</p>
-
-<h2>Project</h2>
-<p>
-QR-Based Food Ordering Website — a restaurant ordering system using
-table QR codes, online menu, order placement, order tracking and an
-admin dashboard.
-</p>
-
-<h2>Documents</h2>
-<p>
-<a href="resume.pdf" target="_blank">View Resume PDF ↗</a>
-</p>
 
 </main>
+
 </body>
 </html>
