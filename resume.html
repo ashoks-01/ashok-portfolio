@@ -4,175 +4,240 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Ashok - Resume</title>
+<title>Ashok - Personal Resume</title>
 
 <style>
 * {
+    margin: 0;
+    padding: 0;
     box-sizing: border-box;
 }
 
+html {
+    scroll-behavior: smooth;
+}
+
 body {
-    margin: 0;
-    padding: 30px;
-    background: #e8edf3;
     font-family: Arial, sans-serif;
+    background: #f1f8fa;
     color: #263449;
+    line-height: 1.6;
 }
 
-.resume {
-    max-width: 850px;
-    margin: auto;
-    padding: 45px;
-    background: white;
-    box-shadow: 0 4px 20px #0002;
+/* NAVBAR */
+nav {
+    background: #102a43;
+    padding: 17px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: sticky;
+    top: 0;
+    z-index: 100;
 }
 
-header {
-    border-bottom: 3px solid #d97706;
-    padding-bottom: 18px;
+.logo {
+    color: #ffffff;
+    font-size: 23px;
+    font-weight: bold;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 22px;
+    font-size: 14px;
+}
+
+nav a:hover {
+    color: #5eead4;
+}
+
+/* HERO */
+.hero {
+    background: linear-gradient(135deg, #102a43, #087e8b);
+    color: white;
+    padding: 75px 8%;
     display: flex;
     align-items: center;
-    gap: 25px;
+    justify-content: center;
+    gap: 55px;
+    flex-wrap: wrap;
 }
 
 .profile-photo {
-    width: 135px;
-    height: 155px;
+    width: 190px;
+    height: 210px;
     object-fit: cover;
     object-position: center 25%;
-    border: 3px solid #d97706;
-    border-radius: 8px;
-    flex-shrink: 0;
-    display: block;
+    border: 5px solid white;
+    border-radius: 20px;
+    box-shadow: 0 8px 25px #0004;
 }
 
-.header-details {
-    flex: 1;
-    min-width: 0;
+.hero-content {
+    max-width: 550px;
 }
 
-h1 {
-    margin: 0;
-    color: #17243a;
-    font-size: 34px;
-    letter-spacing: 2px;
+.hero-content h1 {
+    font-size: 43px;
+    margin-bottom: 8px;
 }
 
-.role {
-    color: #d97706;
-    font-weight: bold;
-    margin-top: 8px;
+.hero-content h3 {
+    color: #5eead4;
+    margin-bottom: 15px;
 }
 
-.contact {
-    font-size: 13px;
-    line-height: 1.8;
-    margin-top: 12px;
+.hero-content p {
+    font-size: 16px;
+    color: #e0f2f1;
 }
 
-h2 {
-    color: #17243a;
-    font-size: 17px;
-    border-bottom: 1px solid #d9e0e8;
-    padding-bottom: 7px;
-    margin-top: 25px;
-}
-
-p, li {
-    font-size: 14px;
-    line-height: 1.7;
-}
-
-ul {
-    padding-left: 20px;
-}
-
-a {
-    color: #315b89;
+.hero-button {
+    display: inline-block;
+    margin-top: 22px;
+    background: #5eead4;
+    color: #102a43;
+    padding: 11px 23px;
+    border-radius: 7px;
     text-decoration: none;
+    font-weight: bold;
+}
+
+/* GENERAL SECTIONS */
+.container {
+    max-width: 1050px;
+    margin: auto;
+    padding: 55px 22px;
+}
+
+.section-title {
+    text-align: center;
+    font-size: 29px;
+    color: #102a43;
+    margin-bottom: 30px;
+}
+
+.section-title span {
+    color: #087e8b;
+}
+
+.card {
+    background: white;
+    padding: 27px;
+    border-radius: 13px;
+    box-shadow: 0 5px 20px #0000000d;
+    margin-bottom: 20px;
+}
+
+.card h3 {
+    color: #087e8b;
+    margin-bottom: 12px;
+}
+
+/* CONTACT */
+.contact-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px;
+}
+
+.contact-item {
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px #0000000b;
     overflow-wrap: anywhere;
 }
 
-.project {
-    background: #f4f6f9;
-    padding: 14px;
-    border-left: 4px solid #d97706;
-}
-
-button {
+.contact-item strong {
     display: block;
-    margin: 20px auto;
-    padding: 12px 25px;
-    background: #17243a;
+    color: #087e8b;
+    margin-bottom: 5px;
+}
+
+a {
+    color: #087e8b;
+    text-decoration: none;
+}
+
+/* SKILLS */
+.skills {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 13px;
+}
+
+.skill {
+    background: #d9f4f1;
+    color: #075b63;
+    padding: 10px 20px;
+    border-radius: 7px;
+    font-weight: bold;
+}
+
+/* PROJECT */
+.project {
+    border-left: 5px solid #087e8b;
+}
+
+.project p {
+    margin-top: 12px;
+}
+
+/* INTERESTS */
+.interest-list {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px;
+}
+
+.interest {
+    background: white;
+    padding: 18px;
+    border-radius: 9px;
+    box-shadow: 0 4px 15px #0000000b;
+}
+
+/* FOOTER */
+footer {
+    background: #102a43;
     color: white;
-    border: none;
-    border-radius: 5px;
-    cursor: pointer;
-    font-size: 15px;
+    text-align: center;
+    padding: 25px;
 }
 
-@page {
-    size: A4;
-    margin: 12mm;
+footer p {
+    color: #cbd5e1;
+    font-size: 14px;
 }
 
-@media print {
-    body {
-        padding: 0;
-        background: white;
-        -webkit-print-color-adjust: exact;
-        print-color-adjust: exact;
-    }
-
-    .resume {
-        max-width: 100%;
-        box-shadow: none;
-        padding: 20px;
-    }
-
-    button {
-        display: none !important;
-    }
-
-    .profile-photo {
-        display: block !important;
-        visibility: visible !important;
-        print-color-adjust: exact;
-        -webkit-print-color-adjust: exact;
-    }
-}
-
-@media(max-width:600px) {
-    body {
-        padding: 10px;
-    }
-
-    .resume {
-        padding: 22px;
-    }
-
-    header {
+/* MOBILE */
+@media(max-width: 650px) {
+    nav {
         flex-direction: column;
+        gap: 12px;
+    }
+
+    nav a {
+        margin: 0 6px;
+        font-size: 12px;
+    }
+
+    .hero {
         text-align: center;
-        gap: 15px;
+        padding: 50px 20px;
+        gap: 25px;
     }
 
-    .profile-photo {
-        width: 135px;
-        height: 155px;
-        margin: auto;
+    .hero-content h1 {
+        font-size: 34px;
     }
 
-    .header-details {
-        width: 100%;
-    }
-
-    h1 {
-        font-size: 29px;
-    }
-
-    .contact {
-        overflow-wrap: anywhere;
+    .contact-grid,
+    .interest-list {
+        grid-template-columns: 1fr;
     }
 }
 </style>
@@ -180,40 +245,168 @@ button {
 
 <body>
 
-<div class="resume">
+<!-- NAVIGATION -->
+<nav>
+    <div class="logo">ASHOK</div>
 
-<header>
+    <div>
+        <a href="#about">About</a>
+        <a href="#education">Education</a>
+        <a href="#skills">Skills</a>
+        <a href="#project">Project</a>
+        <a href="#contact">Contact</a>
+    </div>
+</nav>
 
-    <!-- PROFILE PHOTO -->
+<!-- HERO SECTION -->
+<section class="hero">
+
     <img
         src="https://ashoks-01.github.io/ashok-portfolio/profile.jpg"
         alt="Ashok Profile Photo"
         class="profile-photo"
-        loading="eager"
     >
 
-    <div class="header-details">
+    <div class="hero-content">
+        <h1>Hello, I'm ASHOK</h1>
 
-        <h1>ASHOK</h1>
+        <h3>B.E. COMPUTER SCIENCE ENGINEERING STUDENT</h3>
 
-        <div class="role">
-            B.E. COMPUTER SCIENCE ENGINEERING STUDENT
+        <p>
+            I am a third-year Computer Science Engineering student
+            interested in web development, software development
+            and learning new technologies.
+        </p>
+
+        <a href="#contact" class="hero-button">
+            Contact Me
+        </a>
+    </div>
+
+</section>
+
+<!-- ABOUT -->
+<section class="container" id="about">
+
+    <h2 class="section-title">Career <span>Objective</span></h2>
+
+    <div class="card">
+        <p>
+            Motivated third-year B.E. Computer Science Engineering
+            student interested in developing practical software
+            applications and improving programming and web
+            development skills. Looking for opportunities to learn
+            new technologies and apply technical knowledge to
+            real-world projects.
+        </p>
+    </div>
+
+</section>
+
+<!-- EDUCATION -->
+<section class="container" id="education">
+
+    <h2 class="section-title">My <span>Education</span></h2>
+
+    <div class="card">
+        <h3>B.E. Computer Science Engineering</h3>
+
+        <p>Maratha Mandal's Engineering College, Belagavi</p>
+        <p>Academic Year: Third Year</p>
+        <p>Expected Graduation: 2028</p>
+        <p>CGPA: 7.5</p>
+    </div>
+
+</section>
+
+<!-- SKILLS -->
+<section class="container" id="skills">
+
+    <h2 class="section-title">Technical <span>Skills</span></h2>
+
+    <div class="card">
+        <div class="skills">
+            <span class="skill">HTML</span>
+            <span class="skill">CSS</span>
+            <span class="skill">JavaScript</span>
+            <span class="skill">PHP</span>
+            <span class="skill">MySQL</span>
+        </div>
+    </div>
+
+</section>
+
+<!-- PROJECT -->
+<section class="container" id="project">
+
+    <h2 class="section-title">Academic <span>Project</span></h2>
+
+    <div class="card project">
+
+        <h3>QR-Based Food Ordering Website</h3>
+
+        <p>
+            <strong>Technologies:</strong>
+            PHP, MySQL, HTML, CSS, JavaScript
+        </p>
+
+        <p>
+            Developed a web-based restaurant ordering system
+            that allows customers to scan table QR codes,
+            browse the food menu, place orders and track order status.
+        </p>
+
+        <p>
+            The system includes an admin dashboard for managing
+            orders and menu availability.
+        </p>
+
+    </div>
+
+</section>
+
+<!-- AREAS OF INTEREST -->
+<section class="container">
+
+    <h2 class="section-title">Areas of <span>Interest</span></h2>
+
+    <div class="interest-list">
+        <div class="interest">Web Development</div>
+        <div class="interest">Software Development</div>
+        <div class="interest">Learning New Technologies</div>
+        <div class="interest">Building Practical Projects</div>
+    </div>
+
+</section>
+
+<!-- CONTACT -->
+<section class="container" id="contact">
+
+    <h2 class="section-title">Contact <span>Details</span></h2>
+
+    <div class="contact-grid">
+
+        <div class="contact-item">
+            <strong>Phone</strong>
+            8904187405
         </div>
 
-        <div class="contact">
-            Phone: 8904187405<br>
-
-            Email:
+        <div class="contact-item">
+            <strong>Email</strong>
             <a href="mailto:ashokssanjive180@gmail.com">
                 ashokssanjive180@gmail.com
-            </a><br>
+            </a>
+        </div>
 
-            GitHub:
+        <div class="contact-item">
+            <strong>GitHub</strong>
             <a href="https://github.com/ashoks-01" target="_blank">
-                github.com/ashoks-01
-            </a><br>
+                Visit GitHub
+            </a>
+        </div>
 
-            Portfolio:
+        <div class="contact-item">
+            <strong>Portfolio</strong>
             <a href="https://ashoks-01.github.io/ashok-portfolio/"
                target="_blank">
                 View Portfolio
@@ -222,92 +415,14 @@ button {
 
     </div>
 
-</header>
-
-<section>
-<h2>CAREER OBJECTIVE</h2>
-<p>
-Motivated third-year B.E. Computer Science Engineering student
-interested in developing practical software applications and
-improving programming and web development skills. Looking for
-opportunities to learn new technologies and apply technical
-knowledge to real-world projects.
-</p>
 </section>
 
-<section>
-<h2>EDUCATION</h2>
-<p>
-<strong>B.E. Computer Science Engineering</strong><br>
-Maratha Mandal's Engineering College, Belagavi<br>
-Academic Year: Third Year<br>
-Expected Graduation: 2028<br>
-CGPA: 7.5
-</p>
-</section>
-
-<section>
-<h2>TECHNICAL SKILLS</h2>
-<ul>
-<li>HTML</li>
-<li>CSS</li>
-<li>JavaScript</li>
-<li>PHP</li>
-<li>MySQL</li>
-</ul>
-</section>
-
-<section>
-<h2>ACADEMIC PROJECT</h2>
-
-<div class="project">
-
-<strong>QR-Based Food Ordering Website</strong>
-
-<p>
-<strong>Technologies:</strong>
-PHP, MySQL, HTML, CSS, JavaScript
-</p>
-
-<p>
-Developed a web-based restaurant ordering system that allows
-customers to scan table QR codes, browse the food menu,
-place orders and track order status.
-</p>
-
-<p>
-The system includes an admin dashboard for managing orders
-and menu availability.
-</p>
-
-</div>
-</section>
-
-<section>
-<h2>AREAS OF INTEREST</h2>
-<ul>
-<li>Web Development</li>
-<li>Software Development</li>
-<li>Learning New Technologies</li>
-<li>Building Practical Projects</li>
-</ul>
-</section>
-
-<section>
-<h2>PERSONAL PROFILE</h2>
-<p>
-<strong>Name:</strong> Ashok<br>
-<strong>Course:</strong> B.E. Computer Science Engineering<br>
-<strong>College:</strong> Maratha Mandal's Engineering College,
-Belagavi
-</p>
-</section>
-
-</div>
-
-<button onclick="window.print()">
-Download Resume as PDF
-</button>
+<!-- FOOTER -->
+<footer>
+    <h3>ASHOK</h3>
+    <p>B.E. Computer Science Engineering Student</p>
+    <p>© 2026 Ashok. All Rights Reserved.</p>
+</footer>
 
 </body>
 </html>
